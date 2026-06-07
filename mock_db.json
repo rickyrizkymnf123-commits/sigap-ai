@@ -1,0 +1,171 @@
+{
+  "profiles": [
+    {
+      "id": "00000000-0000-0000-0000-000000000000",
+      "full_name": "Pemilik Toko",
+      "email": "toko@kopi.com",
+      "role": "super_admin",
+      "plan": "pro",
+      "credits_balance": 184,
+      "avatar_url": null,
+      "two_factor_enabled": false,
+      "created_at": "2026-06-07T15:09:47.123Z",
+      "updated_at": "2026-06-07T15:42:12.349Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "sub_mock_1",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "plan": "pro",
+      "status": "active",
+      "messages_quota": 700,
+      "messages_used": 142,
+      "started_at": "2026-06-07T15:09:47.123Z",
+      "expires_at": "2026-07-07T15:09:47.123Z",
+      "created_at": "2026-06-07T15:09:47.123Z"
+    }
+  ],
+  "wa_numbers": [
+    {
+      "id": "mock-id-oyaegvfyh",
+      "created_at": "2026-06-07T15:27:47.869Z",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "phone_number": "6289691556611",
+      "display_name": "cs",
+      "waha_session_id": "sigap_00000000_1780846067764",
+      "status": "connected",
+      "connected_at": "2026-06-07T15:35:00.000Z"
+    }
+  ],
+  "ai_agents": [
+    {
+      "id": "agent_mock_default",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "wa_number_id": "mock-id-oyaegvfyh",
+      "name": "Asisten Kopi Nusantara",
+      "ai_model": "gemini-1.5-flash",
+      "system_prompt": "Kamu adalah asisten penjualan Kopi Nusantara. Jawab pertanyaan pembeli tentang menu kopi, harga, dan lokasi outlet dengan ramah, sopan, dan dalam Bahasa Indonesia.",
+      "is_active": true,
+      "temperature": 0.7,
+      "max_tokens": 500,
+      "created_at": "2026-06-07T15:09:47.123Z",
+      "updated_at": "2026-06-07T15:09:47.123Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "mock-id-7eyxq5m5d",
+      "created_at": "2026-06-07T15:41:44.130Z",
+      "wa_number_id": "mock-id-oyaegvfyh",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "contact_phone": "254537411620921@lid",
+      "contact_name": "254537411620921",
+      "unread_count": 0,
+      "last_message": "Maaf, asisten kami sedang berhalangan. Silakan coba kirim pesan Anda beberapa saat lagi.",
+      "last_message_at": "2026-06-07T15:41:57.128Z",
+      "updated_at": "2026-06-07T15:41:57.135Z"
+    },
+    {
+      "id": "mock-id-7pvzxk3mj",
+      "created_at": "2026-06-07T15:42:12.123Z",
+      "wa_number_id": "mock-id-oyaegvfyh",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "contact_phone": "status@broadcast",
+      "contact_name": "status",
+      "unread_count": 0,
+      "last_message": "Maaf, asisten kami sedang berhalangan. Silakan coba kirim pesan Anda beberapa saat lagi.",
+      "last_message_at": "2026-06-07T15:42:12.367Z",
+      "updated_at": "2026-06-07T15:42:12.374Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "mock-id-8byhtnxij",
+      "created_at": "2026-06-07T15:41:44.138Z",
+      "conversation_id": "mock-id-7eyxq5m5d",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "role": "user",
+      "content": "P",
+      "type": "text",
+      "waha_message_id": "false_254537411620921@lid_3AFE2B3DF7C4D04ECEA9"
+    },
+    {
+      "id": "mock-id-9ssltra15",
+      "created_at": "2026-06-07T15:41:45.022Z",
+      "conversation_id": "mock-id-7eyxq5m5d",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "role": "assistant",
+      "content": "Maaf, asisten kami sedang berhalangan. Silakan coba kirim pesan Anda beberapa saat lagi.",
+      "type": "text",
+      "is_ai_reply": true
+    },
+    {
+      "id": "mock-id-8vupo6ira",
+      "created_at": "2026-06-07T15:41:56.889Z",
+      "conversation_id": "mock-id-7eyxq5m5d",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "role": "user",
+      "content": "S",
+      "type": "text",
+      "waha_message_id": "false_254537411620921@lid_3AFA264A4C7BF9D3102C"
+    },
+    {
+      "id": "mock-id-9gylx43f7",
+      "created_at": "2026-06-07T15:41:57.127Z",
+      "conversation_id": "mock-id-7eyxq5m5d",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "role": "assistant",
+      "content": "Maaf, asisten kami sedang berhalangan. Silakan coba kirim pesan Anda beberapa saat lagi.",
+      "type": "text",
+      "is_ai_reply": true
+    },
+    {
+      "id": "mock-id-385yvp1re",
+      "created_at": "2026-06-07T15:42:12.134Z",
+      "conversation_id": "mock-id-7pvzxk3mj",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "role": "user",
+      "content": "",
+      "type": "image",
+      "waha_message_id": "false_status@broadcast_A5F2E3F897E6FA1146D83B35714816F0_40892534673421@lid"
+    },
+    {
+      "id": "mock-id-4ljayfhoa",
+      "created_at": "2026-06-07T15:42:12.366Z",
+      "conversation_id": "mock-id-7pvzxk3mj",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "role": "assistant",
+      "content": "Maaf, asisten kami sedang berhalangan. Silakan coba kirim pesan Anda beberapa saat lagi.",
+      "type": "text",
+      "is_ai_reply": true
+    }
+  ],
+  "credit_transactions": [
+    {
+      "id": "mock-id-t94w693i0",
+      "created_at": "2026-06-07T15:41:45.015Z",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "amount": -1,
+      "type": "usage",
+      "description": "Balasan AI otomatis ke 254537411620921"
+    },
+    {
+      "id": "mock-id-v7vpqjl2o",
+      "created_at": "2026-06-07T15:41:57.120Z",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "amount": -1,
+      "type": "usage",
+      "description": "Balasan AI otomatis ke 254537411620921"
+    },
+    {
+      "id": "mock-id-ullwnb1z3",
+      "created_at": "2026-06-07T15:42:12.358Z",
+      "user_id": "00000000-0000-0000-0000-000000000000",
+      "amount": -1,
+      "type": "usage",
+      "description": "Balasan AI otomatis ke status"
+    }
+  ],
+  "notifications": []
+}
